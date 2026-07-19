@@ -203,6 +203,8 @@ a {
     background: #2a1e11;
 }
 .site-header__inner {
+    position: relative;
+    z-index: 2;
     width: min(1184px, 100% - 48px);
     margin-inline: auto;
     height: 100%;
@@ -260,7 +262,7 @@ a {
 }
 
 .menu-button {
-    display: flex;
+    display: none;
     flex-direction: column;
     gap: 5px;
     width: 42px;
@@ -288,15 +290,22 @@ a {
 
 .drawer {
     visibility: hidden;
-    position: fixed;
-    inset: 64px 0 0;
+    position: absolute;
+    z-index: 1;
+    inset: 100% 0 auto;
+    height: calc(100vh - 64px);
+    height: calc(100dvh - 64px);
     opacity: 0;
-    background: rgba(42, 30, 17, 0.98);
+    overflow-y: auto;
+    background: #2a1e11;
+    overscroll-behavior: contain;
+    pointer-events: none;
     transition: 0.3s;
 }
 .drawer.is-open {
     visibility: visible;
     opacity: 1;
+    pointer-events: auto;
 }
 .drawer ul {
     display: grid;
@@ -325,14 +334,19 @@ a {
     overflow: hidden;
     background: #2a1e11;
 }
-.hero__image,
+.hero__picture,
 .hero__shade {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
 }
+.hero__picture {
+    display: block;
+}
 .hero__image {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 .hero__shade {
@@ -439,6 +453,10 @@ a {
 }
 .concept__visual {
     position: relative;
+}
+.concept__visual picture,
+.menu-card picture {
+    display: block;
 }
 .concept__visual::after {
     content: "";
@@ -778,6 +796,9 @@ a {
     .site-header__visit {
         display: none;
     }
+    .menu-button {
+        display: flex;
+    }
     .concept__grid,
     .story__columns,
     .access__grid {
@@ -823,7 +844,8 @@ a {
         background: #2a1e11;
     }
     .drawer {
-        inset-block-start: 60px;
+        height: calc(100vh - 60px);
+        height: calc(100dvh - 60px);
     }
     .hero {
         min-height: 620px;
