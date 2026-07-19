@@ -8,14 +8,15 @@
             content="天然酵母のパンと季節のスープのお店、paisible（ペジーブル）。"
         />
         <title>paisible | パンとスープのお店</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Noto+Sans+JP:wght@300;400&family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap"
-            rel="stylesheet"
-        />
         <link rel="stylesheet" href="assets/css/style.css" />
         <script src="assets/js/main.js" defer></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Noto+Sans+JP:wght@300&family=Shippori+Mincho:wght@500&family=Zen+Kaku+Gothic+New:wght@400&display=swap"
+            rel="stylesheet"
+        />
     </head>
     <body>
         <a class="skip-link" href="#main">本文へ移動</a>
@@ -65,11 +66,23 @@
 
         <main id="main">
             <section class="hero" id="top" aria-labelledby="hero-title">
-                <img
-                    class="hero__image"
-                    src="assets/img/hero.jpg"
-                    alt="スープにクリームを添える様子"
-                />
+                <picture class="hero__picture">
+                    <source
+                        media="(max-width: 768px)"
+                        srcset="assets/img/hero-sp.webp"
+                        type="image/webp"
+                        width="900"
+                        height="600"
+                    />
+                    <img
+                        class="hero__image"
+                        src="assets/img/hero-pc.webp"
+                        width="2000"
+                        height="1333"
+                        alt="スープにクリームを添える様子"
+                        fetchpriority="high"
+                    />
+                </picture>
                 <div class="hero__shade"></div>
                 <div class="hero__content">
                     <p class="hero__eyebrow">Bread &amp; Soup</p>
@@ -96,10 +109,23 @@
             >
                 <div class="container concept__grid">
                     <div class="concept__visual reveal">
-                        <img
-                            src="assets/img/concept.jpg"
-                            alt="丁寧に焼き上げた天然酵母パン"
-                        />
+                        <picture>
+                            <source
+                                media="(max-width: 768px)"
+                                srcset="assets/img/concept-sp.webp"
+                                type="image/webp"
+                                width="600"
+                                height="900"
+                            />
+                            <img
+                                src="assets/img/concept.webp"
+                                width="900"
+                                height="1350"
+                                alt="丁寧に焼き上げた天然酵母パン"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </picture>
                         <p class="concept__badge">Since<br />2015</p>
                     </div>
                     <div class="concept__copy reveal">
@@ -145,10 +171,23 @@
                     </header>
                     <div class="menu__grid">
                         <article class="menu-card reveal">
-                            <img
-                                src="assets/img/menu1.jpg"
-                                alt="スライスしたカンパーニュ"
-                            />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu1-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="900"
+                                />
+                                <img
+                                    src="assets/img/menu1.webp"
+                                    width="900"
+                                    height="1350"
+                                    alt="スライスしたカンパーニュ"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Bread</span><b>¥ 380</b>
                             </div>
@@ -158,10 +197,23 @@
                             </p>
                         </article>
                         <article class="menu-card reveal">
-                            <img
-                                src="assets/img/menu2.jpg"
-                                alt="本日のポタージュ"
-                            />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu2-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="400"
+                                />
+                                <img
+                                    src="assets/img/menu2.webp"
+                                    width="900"
+                                    height="600"
+                                    alt="本日のポタージュ"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Soup</span><b>¥ 680</b>
                             </div>
@@ -171,7 +223,23 @@
                             </p>
                         </article>
                         <article class="menu-card reveal">
-                            <img src="assets/img/menu3.jpg" alt="くるみパン" />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu3-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="401"
+                                />
+                                <img
+                                    src="assets/img/menu3.webp"
+                                    width="900"
+                                    height="601"
+                                    alt="くるみパン"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Bread</span><b>¥ 280</b>
                             </div>
@@ -181,7 +249,23 @@
                             </p>
                         </article>
                         <article class="menu-card reveal">
-                            <img src="assets/img/menu4.jpg" alt="フーガス" />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu4-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="901"
+                                />
+                                <img
+                                    src="assets/img/menu4.webp"
+                                    width="900"
+                                    height="1352"
+                                    alt="フーガス"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Bread</span><b>¥ 320</b>
                             </div>
@@ -191,10 +275,23 @@
                             </p>
                         </article>
                         <article class="menu-card reveal">
-                            <img
-                                src="assets/img/menu5.jpg"
-                                alt="オニオングラタン"
-                            />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu5-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="400"
+                                />
+                                <img
+                                    src="assets/img/menu5.webp"
+                                    width="900"
+                                    height="600"
+                                    alt="オニオングラタン"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Soup</span><b>¥ 780</b>
                             </div>
@@ -204,10 +301,23 @@
                             </p>
                         </article>
                         <article class="menu-card reveal">
-                            <img
-                                src="assets/img/menu6.jpg"
-                                alt="パンとスープのセット"
-                            />
+                            <picture>
+                                <source
+                                    media="(max-width: 768px)"
+                                    srcset="assets/img/menu6-sp.webp"
+                                    type="image/webp"
+                                    width="600"
+                                    height="784"
+                                />
+                                <img
+                                    src="assets/img/menu6.webp"
+                                    width="900"
+                                    height="1176"
+                                    alt="パンとスープのセット"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                             <div class="menu-card__meta">
                                 <span>Set</span><b>¥ 1,280</b>
                             </div>
@@ -234,7 +344,14 @@
                         Story
                     </p>
                     <div class="story__visual reveal">
-                        <img src="assets/img/story.jpg" alt="夕暮れの麦畑" />
+                        <img
+                            src="assets/img/story.webp"
+                            width="900"
+                            height="600"
+                            alt="夕暮れの麦畑"
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <div>
                             <h2 id="story-title">
                                 小麦と菌と<br />共にあります
@@ -284,20 +401,36 @@
                     <div class="inside__grid">
                         <img
                             class="inside__one reveal"
-                            src="assets/img/inside1.jpg"
+                            src="assets/img/inside1.webp"
+                            width="800"
+                            height="533"
                             alt="木の家具が並ぶ店内"
+                            loading="lazy"
+                            decoding="async"
                         /><img
                             class="inside__two reveal"
-                            src="assets/img/inside2.jpg"
+                            src="assets/img/inside2.webp"
+                            width="800"
+                            height="1200"
                             alt="明るい窓辺の客席"
+                            loading="lazy"
+                            decoding="async"
                         /><img
                             class="inside__three reveal"
-                            src="assets/img/inside3.jpg"
+                            src="assets/img/inside3.webp"
+                            width="800"
+                            height="1067"
                             alt="中庭のような客席"
+                            loading="lazy"
+                            decoding="async"
                         /><img
                             class="inside__four reveal"
-                            src="assets/img/inside4.jpg"
+                            src="assets/img/inside4.webp"
+                            width="800"
+                            height="533"
                             alt="落ち着いた照明の店内"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
                     <p class="inside__lead reveal">
